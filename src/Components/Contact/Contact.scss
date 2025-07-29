@@ -1,0 +1,120 @@
+@use '../../App.scss';
+
+.contact {
+    height: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+    @include App.mobile{
+        width:100%;
+        padding-left: 10px;
+        flex-direction: column;
+
+    }
+
+    .textContainer {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        // padding-left: 10em;
+
+        @include App.mobile{
+           gap: 10px;
+           text-align: center;
+           align-items: center;
+            
+        }
+
+        h1 {
+            font-size: 80px;
+            font-weight: 100;
+            line-height: 80px;
+
+            @include App.mobile{
+                font-size: 36px;
+                margin-top: 80px;
+                line-height: 50px;
+
+
+                
+            }
+
+        }
+
+        span {
+            font-weight: 300;
+
+        }
+
+
+    }
+
+    .formContainer {
+        flex: 1;
+        position: relative;
+        @include App.mobile{
+            padding: 10px;
+            width: 100%;
+            
+            
+        }
+        
+        .phoneSvg {
+            position: absolute;
+            margin: auto;
+            z-index: -1;
+           
+            video{
+                border: 0.5 solid white;
+                border-radius: 50%;
+                @include App.mobile{
+                    width: 100%;
+                    height: auto;
+                    margin-left: 4rem;
+
+                }
+
+            }
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            // padding-right: 10em;
+
+            input,
+            textarea {
+                padding: 20px;
+                background-color: transparent;
+                border: 1px solid white;
+                color: white;
+
+                @include App.mobile{
+                    padding: 10px;
+                    
+                    
+                }
+            }
+
+            button {
+                padding: 20px;
+                border: none;
+                background-color: orange;
+                border-radius: 10px;
+                font-weight: 500;
+                cursor: pointer;
+
+                @include App.mobile{
+                    padding: 10px;
+                    
+                }
+            }
+        }
+
+    }
+}

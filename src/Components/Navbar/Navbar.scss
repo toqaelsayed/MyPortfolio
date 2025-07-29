@@ -1,0 +1,45 @@
+@use '../../App.scss';
+
+.Navbar{
+    height: 100px;
+    
+
+    .wrapper{
+        max-width: 1000px;
+        margin: auto;
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+       height: 100px;
+       @include App.mobile{
+        justify-content: flex-end;
+        padding: 20px;
+    }
+
+    }
+    span{
+        font-weight: bold;
+        @include App.mobile{
+            display: none;
+        }
+
+    }
+    .social{
+        display: flex;
+        gap: 20;
+        cursor: pointer;
+
+    }
+    img{
+        height: 35px;
+        width: 35px;
+
+        @include App.mobile{
+            height: 20px;
+            width: 20px;
+        }
+    }
+
+
+
+}
